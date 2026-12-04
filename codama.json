@@ -1,0 +1,17 @@
+{
+  "idl": "target/idl/token_extensions.json",
+  "before": [],
+  "scripts": {
+    "js": {
+      "from": "@codama/renderers-js",
+      "args": [
+        ".",
+        {
+          "generatedFolder": "scripts/generated",
+          "syncPackageJson": false,
+          "kitImportStrategy": "rootOnly"
+        }
+      ]
+    }
+  }
+}
